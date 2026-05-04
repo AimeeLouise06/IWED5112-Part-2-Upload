@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff7fa;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+:root {
+    --pink: #f7c6d9;
+    --rose: #e89abf;
+    --dark: #333333;
+    --white: #ffffff;
+}
+
+.Logo {
+    width: 150px;   
+    height: auto;   
+    display: block;
+    margin: 0 auto 10px auto; 
+}
+
+header {
+    background-color: var(--pink);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid var(--rose);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero {
+    background-color: var(--rose);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: var(--white);
+    color: var(--rose);
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.features {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.features h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.service-box {
+    background-color: var(--white);
+    border: 1px solid var(--pink);
+    padding: 20px;
+    margin: 15px auto;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.portfolio {
+    padding: 10px 10px;
+    text-align: center;
+}
+
+.portfolio img {
+    width: 200px;
+    height: auto;
+    margin: 100px;
+    border-radius: 10px;
+    border: 3px solid var(--pink);
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+iframe {
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 2px solid var(--pink);
+}
+
+footer {
+    background-color: var(--pink);
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    border-top: 3px solid var(--rose);
+}
+
+footer p {
+    color: var(--dark);
+    font-weight: 600;
+}
